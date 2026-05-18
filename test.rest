@@ -1,2 +1,30 @@
 GET http://localhost:3000/users
 
+### Get contact by ID
+GET http://localhost:3000/users/6a01031d482a51cac20147f5
+
+### Create contact
+POST http://localhost:3000/users HTTP/1.1
+Content-Type: application/json
+
+{
+    "firstName": "John",
+    "lastName": "Smith",
+    "email": "john.smith@example.com",
+    "favoriteColor": "blue"
+}
+
+### PUT contact
+PUT http://localhost:3000/users/6a01057e482a51cac20147f9 HTTP/1.1
+Content-Type: application/json
+
+{
+    "firstName": "Ayanne",
+    "lastName": "Brignol",
+    "email": "ayanne@nomail.com",
+    "favoriteColor": "brown",
+    "birthday": "2020-08-30"
+}
+
+### DELETE contact
+DELETE http://localhost:3000/users/6a09fe7b28cbdd2cdb6eb092 HTTP/1.1

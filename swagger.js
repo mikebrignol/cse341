@@ -5,7 +5,12 @@ const doc = {
         title: 'contacts API',
         description: 'A simple API to manage contacts'
     },
-    host: 'localhost:3000',
+    host: 'cse341-z9gc.onrender.com',
+    servers: [
+    {
+      url: 'https://cse341-project.onrender.com'
+    }
+    ],
     schemes: ['http', 'https']
  };
 const outputFile = './swagger_output.json';

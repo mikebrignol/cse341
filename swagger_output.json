@@ -5,7 +5,12 @@
     "description": "A simple API to manage contacts",
     "version": "1.0.0"
   },
-  "host": "localhost:3000",
+  "host": "cse341-z9gc.onrender.com",
+  "servers": [
+    {
+      "url": "https://cse341-project.onrender.com"
+    }
+  ],
   "basePath": "/",
   "schemes": [
     "http",
